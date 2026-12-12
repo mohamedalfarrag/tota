@@ -8,6 +8,8 @@
 <meta property="og:title" content="مغامرات توتا">
 <meta property="og:description" content="نينو وكيوي اختفوا، وتوتا معاها خريطة. هل هتقدر توصلّهم؟">
 <meta property="og:image" content="img/story_map.jpg">
+<link rel="alternate" hreflang="ar" href="https://mohamedalfarrag.github.io/tota/">
+<link rel="alternate" hreflang="en" href="https://mohamedalfarrag.github.io/tota/en/">
 <!-- private draft: stays local until the game is finished. Images: node tools/site-images.cjs (from game/) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,6 +89,9 @@
   .theme svg { width: 22px; height: 22px; grid-area: 1 / 1; }
   .theme .sun, .is-dark .theme .moon { display: none; }
   .is-dark .theme .sun { display: block; }
+  .lang { flex: none; font-weight: 700; font-size: 1rem; line-height: 1.4; text-decoration: none; color: var(--ink); background: var(--card);
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; transition: border-color .2s; }
+  .lang:hover { border-color: var(--gold); }
   .nav ul a:hover { opacity: 1; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 7px; }
 
   /* ---------- hero (layered, parallax) ---------- */
@@ -246,6 +251,7 @@
     .features { grid-template-columns: 1fr 1fr; }
     .story { grid-template-columns: 1fr; }
     .nav ul { display: none; }
+    .nav .lang { margin-inline-start: auto; }
   }
   @media (max-width: 640px) {
     body { font-size: 17px; }
@@ -306,6 +312,7 @@
         <li><a href="#download">التحميل</a></li>
         <li><a href="#dev">المطوّر</a></li>
       </ul>
+      <a class="lang" href="en/" hreflang="en" lang="en" dir="ltr" title="English version">English</a>
       <button class="theme" type="button" aria-label="الوضع الغامق" title="فاتح / غامق">
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
